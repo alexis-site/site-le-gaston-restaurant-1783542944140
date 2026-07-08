@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Legaston | Restaurant Gastronomique Moderne & Fait Maison à Bordeaux</title>
+    <meta name="description" content="Découvrez Legaston au centre de Bordeaux (Rue Georges Bonnac). Une cuisine française moderne, généreuse et 100% fait maison à base de produits frais. Note de 4,9/5. Réservez votre table.">
+    <meta name="keywords" content="restaurant Bordeaux, restaurant centre Bordeaux, restaurant cuisine française Bordeaux, bistrot Bordeaux, restaurant Georges Bonnac, restaurant produits frais Bordeaux, restaurant fait maison Bordeaux">
+    <link rel="canonical" href="https://www.legaston-bordeaux.fr/">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:title" content="Legaston | Restaurant Cuisine Française & Produits Frais à Bordeaux">
+    <meta property="og:description" content="Une cuisine maison de quartier élégante qui fait aimer Bordeaux. Produits frais, locaux et de saison. Menu bistronomique de 20€ à 30€.">
+    <meta property="og:url" content="https://www.legaston-bordeaux.fr/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200&auto=format&fit=crop">
+    <meta property="restaurant:contact_info:street_address" content="67 Rue Georges Bonnac">
+    <meta property="restaurant:contact_info:locality" content="Bordeaux">
+    <meta property="restaurant:contact_info:postal_code" content="33000">
+    <meta property="restaurant:contact_info:country_name" content="France">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Legaston Bordeaux | Cuisine Authentique & Généreuse">
+    <meta name="twitter:description" content="Le restaurant de quartier élégant à Bordeaux Centre. Note Google de 4,9/5 par nos clients.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200&auto=format&fit=crop">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDFBF7',
+                        darkBg: '#0B0C10',
+                        olive: '#4A533C',
+                        beige: '#E6DFD3',
+                        gold: '#D4AF37',
+                        charcoal: '#1A1C23'
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Legaston",
+      "image": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1000&auto=format&fit=crop",
+      "@id": "https://www.legaston-bordeaux.fr/#restaurant",
+      "url": "https://www.legaston-bordeaux.fr/",
+      "telephone": "0556513943",
+      "priceRange": "$$",
+      "servesCuisine": "French",
+      "acceptsReservations": "true",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "128"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "67 Rue Georges Bonnac",
+        "addressLocality": "Bordeaux",
+        "postalCode": "33000",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.839842,
+        "longitude": -0.584318
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "12:00",
+          "closes": "14:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "19:30",
+          "closes": "22:30"
+        }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://www.legaston-bordeaux.fr/"
+      }]
+    }
+    </script>
+
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.5s ease, color 0.5s ease;
+        }
+        .font-title {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        .dark ::-webkit-scrollbar-track {
+            background: #0B0C10;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4A533C;
+            border-radius: 4px;
+        }
+        /* Masonry Aspect Ratio fixes */
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoal antialiased overflow-x-hidden">
+
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        function App() {
+            // Dark Mode State
+            const [darkMode, setDarkMode] = useState(false);
+            const [isScrolled, setIsScrolled] = useState(false);
+            const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+            const [lightboxImg, setLightboxImg] = useState(null);
+            const [showScrollTop, setShowScrollTop] = useState(false);
+
+            // Gérer le scroll (Navbar sticky & Bouton retour en haut)
+            useEffect(() => {
+                const handleScroll = () => {
+                    setIsScrolled(window.scrollY > 50);
+                    setShowScrollTop(window.scrollY > 600);
+                };
+                window.addEventListener('scroll', handleScroll);
+                return () => window.removeEventListener('scroll', handleScroll);
+            }, []);
+
+            // Effet d'apparition au défilement (Intersection Observer basique pour émuler Framer Motion)
+            useEffect(() => {
+                const observers = [];
+                const elements = document.querySelectorAll('.animate-on-scroll');
+                
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('opacity-100', 'translate-y-0');
+                            entry.target.classList.remove('opacity-0', 'translate-y-10');
+                        }
+                    });
+                }, { threshold: 0.1 });
+
+                elements.forEach(el => {
+                    el.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-10', 'will-change-transform');
+                    observer.observe(el);
+                });
+
+                return () => observer.disconnect();
+            }, []);
+
+            const toggleDarkMode = () => {
+                setDarkMode(!darkMode);
+                document.documentElement.classList.toggle('dark');
+            };
+
+            const platsIncontournables = [
+                { title: "Le Magret de Canard du Sud-Ouest", desc: "Rôti au miel de gironde et épices douces, mousseline de panais aux éclats de noisettes.", price: "24€", img: "https://images.unsplash.com/photo-1518492104633-130d0cc84637?q=80&w=600&auto=format&fit=crop" },
+                { title: "La Pièce de Bœuf d'Aquitaine", desc: "Faux-filet escorté de frites maison coupées au couteau, sauce signature au Saint-Émilion.", price: "26€", img: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop" },
+                { title: "Le Retour du Marché", desc: "Arrivage quotidien selon la criée, légumes de saison glacés et émulsion de beurre blanc au yuzu.", price: "22€", img: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=600&auto=format&fit=crop" },
+                { title: "Le Tartare de Légast", desc: "Coupé finement au couteau, préparé minute à la façon du Chef, câpres de Pantelleria.", price: "19€", img: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop" },
+                { title: "Le Fondant Chocolat Intense", desc: "Cœur coulant de chocolat noir 72%, pointe de fleur de sel de Noirmoutier et glace vanille Bourbon.", price: "9€", img: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop" },
+                { title: "Le Dessert de Saison", desc: "Tarte fine revisitée, fruits locaux cueillis à pleine maturité, crème crue fermière.", price: "8€", img: "https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&auto=format&fit=crop" }
+            ];
+
+            const pointsForts = [
+                { icon: "utensils", title: "Cuisine Maison", desc: "Chaque assiette est pensée, cuisinée et dressée sur place par notre équipe de passionnés." },
+                { icon: "leaf", title: "Produits Frais & Locaux", desc: "Arrivages quotidiens en circuit court pour soutenir nos producteurs girondins." },
+                { icon: "banknote", title: "Rapport Qualité/Prix", desc: "Une expérience bistronomique raffinée accessible à tous, entre 20€ et 30€." },
+                { icon: "heart", title: "Accueil Convivial", desc: "Un esprit de quartier chaleureux, humain, souriant et résolument authentique." },
+                { icon: "star", title: "Étoile des Clients (4.9★)", desc: "Élu parmi les meilleures adresses de quartier grâce à plus de 128 avis Google." },
+                { icon: "map-pin", title: "Centre de Bordeaux", desc: "Idéalement situé rue Georges Bonnac, à deux pas de la place Gambetta." }
+            ];
+
+            const avisGoogle = [
+                { name: "Julien R.", rating: 5, text: "Une merveilleuse découverte ! Le magret de canard est exceptionnel et le service est d'une gentillesse rare. Un rapport qualité/prix imbattable sur Bordeaux.", date: "Il y a 2 semaines" },
+                { name: "Amandine L.", rating: 5, text: "L'ambiance est feutrée et élégante sans être prétentieuse. On s'y sent bien immédiatement. Tout est fait maison et cela se sent dès la première bouchée.", date: "Il y a 1 mois" },
+                { name: "Pierre-Yves M.", rating: 5, text: "Le parfait bistrot de quartier moderne. Les plats sont généreux, l'accueil est convivial et la carte des vins est choisie avec goût. J'y reviendrai sans hésiter.", date: "Il y a 3 jours" }
+            ];
+
+            const galeriePhotos = [
+                { url: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop", caption: "L'ambiance feutrée de notre salle" },
+                { url: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop", caption: "Dressage méticuleux du poisson du marché" },
+                { url: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop", caption: "Notre terrasse conviviale lors des beaux jours" },
+                { url: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800&auto=format&fit=crop", caption: "Douceurs sucrées de notre chef pâtissier" },
+                { url: "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?q=80&w=800&auto=format&fit=crop", caption: "Le feu de l'action en cuisine" },
+                { url: "https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=800&auto=format&fit=crop", caption: "Une sélection rigoureuse de nectars locaux" }
+            ];
+
+            const faqs = [
+                { q: "Proposez-vous des options végétariennes ?", a: "Absolument. Bien que notre carte change régulièrement selon les arrivages, nous proposons toujours une alternative végétale créative et gourmande pour les entrées et plats principaux." },
+                { q: "Le restaurant est-il accessible aux personnes à mobilité réduite ?", a: "Oui, notre salle principale et nos sanitaires sont entièrement de plain-pied et aménagés pour accueillir confortablement tous nos clients." },
+                { q: "Peut-on commander vos plats à emporter ?", a: "Oui ! Nous proposons la vente à emporter sur une sélection de nos plats de saison. En revanche, pour préserver la qualité de nos produits, nous ne faisons pas de livraison à domicile." },
+                { q: "Faut-il obligatoirement réserver à l'avance ?", a: "La réservation est fortement conseillée, particulièrement pour le service du soir et le week-end, notre capacité d'accueil étant volontairement intimiste pour choyer chaque table." }
+            ];
+
+            return (
+                <div className={`${darkMode ? 'dark text-gray-100' : 'text-charcoal'} min-h-screen bg-cream dark:bg-darkBg transition-colors duration-300`}>
+                    
+                    {/* MENU STICKY */}
+                    <nav className={`fixed top-0 w-full z-50 transition-all duration-500 ${isScrolled ? 'bg-cream/90 dark:bg-darkBg/90 backdrop-blur-md py-4 shadow-sm border-b border-beige/20 dark:border-charcoal' : 'bg-transparent py-6'}`}>
+                        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+                            <a href="#" className="font-title text-2xl lg:text-3xl font-bold tracking-widest text-olive dark:text-beige flex items-center gap-2">
+                                LEGASTON
+                            </a>
+                            
+                            {/* Liens Desktop */}
+                            <div className="hidden md:flex items-center space-x-8 font-medium text-sm tracking-wider uppercase">
+                                <a href="#propos" className="hover:text-olive/70 dark:hover:text-gold transition">Le Restaurant</a>
+                                <a href="#carte" className="hover:text-olive/70 dark:hover:text-gold transition">La Carte</a>
+                                <a href="#valeurs" className="hover:text-olive/70 dark:hover:text-gold transition">Engagements</a>
+                                <a href="#galerie" className="hover:text-olive/70 dark:hover:text-gold transition">Galerie</a>
+                                <a href="#reservation" className="bg-olive text-cream dark:bg-beige dark:text-darkBg px-5 py-2.5 rounded-full hover:bg-olive/90 dark:hover:bg-white transition shadow-sm font-semibold">Réserver une Table</a>
+                                
+                                <button onClick={toggleDarkMode} className="p-2 rounded-full hover:bg-beige/30 transition text-olive dark:text-beige" aria-label="Changer de mode">
+                                    {darkMode ? <i data-lucide="sun"></i> : <i data-lucide="moon"></i>}
+                                </button>
+                            </div>
+
+                            {/* Actions Mobile */}
+                            <div className="flex items-center md:hidden gap-4">
+                                <button onClick={toggleDarkMode} className="p-2 rounded-full hover:bg-beige/30 transition text-olive dark:text-beige" aria-label="Changer de mode">
+                                    {darkMode ? <i data-lucide="sun" className="w-5 h-5"></i> : <i data-lucide="moon" className="w-5 h-5"></i>}
+                                </button>
+                                <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="text-olive dark:text-beige p-1 focus:outline-none" aria-label="Menu">
+                                    {mobileMenuOpen ? <i data-lucide="x" className="w-6 h-6"></i> : <i data-lucide="menu" className="w-6 h-6"></i>}
+                                </button>
+                            </div>
+                        </div>
+
+                        {/* Menu Mobile déroulant */}
+                        {mobileMenuOpen && (
+                            <div className="md:hidden absolute top-full left-0 w-full bg-cream dark:bg-charcoal border-b border-beige/30 dark:border-gray-800 shadow-xl px-6 py-8 flex flex-col space-y-6 text-center animate-fadeIn font-medium tracking-wide">
+                                <a href="#propos" onClick={() => setMobileMenuOpen(false)} className="text-lg">Le Restaurant</a>
+                                <a href="#carte" onClick={() => setMobileMenuOpen(false)} className="text-lg">La Carte</a>
+                                <a href="#valeurs" onClick={() => setMobileMenuOpen(false)} className="text-lg">Engagements</a>
+                                <a href="#galerie" onClick={() => setMobileMenuOpen(false)} className="text-lg">Galerie</a>
+                                <a href="#reservation" onClick={() => setMobileMenuOpen(false)} className="bg-olive text-cream dark:bg-beige dark:text-darkBg py-3 rounded-full font-semibold">Réserver une Table</a>
+                            </div>
+                        )}
+                    </nav>
+
+                    {/* HERO SECTION */}
+                    <header className="relative h-screen w-full flex items-center justify-center overflow-hidden">
+                        <div className="absolute inset-0 z-0">
+                            <img 
+                                src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1920&auto=format&fit=crop" 
+                                alt="Intérieur tamisé et élégant du restaurant Legaston à Bordeaux" 
+                                className="w-full h-full object-cover scale-105 transform transition duration-1000 brightness-[0.45]"
+                            />
+                        </div>
+                        
+                        <div className="relative z-10 text-center max-w-4xl px-6 flex flex-col items-center">
+                            <div className="mb-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-white border border-white/20 text-xs tracking-widest uppercase font-semibold">
+                                <span className="flex h-2 w-2 rounded-full bg-gold animate-pulse"></span>
+                                Cuisine authentique du terroir girondin
+                            </div>
+                            <h1 className="font-title text-4xl sm:text-6xl lg:text-7xl font-bold text-white tracking-tight leading-tight mb-6">
+                                Une cuisine maison qui fait <span className="italic text-beige font-normal">aimer Bordeaux</span>.
+                            </h1>
+                            <p className="text-gray-200 text-lg sm:text-xl max-w-2xl mb-10 font-light leading-relaxed">
+                                Au cœur de la ville, découvrez un bistrot moderne mêlant convivialité sincère, élégance sobre et assiettes généreuses élaborées avec passion.
+                            </p>
+                            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                                <a href="#reservation" className="bg-white hover:bg-beige text-darkBg px-8 py-4 rounded-full font-semibold tracking-wide shadow-lg transform hover:-translate-y-0.5 transition duration-200">
+                                    Réserver une table
+                                </a>
+                                <a href="#carte" className="border border-white/40 hover:border-white backdrop-blur-sm text-white px-8 py-4 rounded-full font-semibold tracking-wide hover:bg-white/10 transition duration-200">
+                                    Découvrir la carte
+                                </a>
+                            </div>
+                        </div>
+
+                        {/* Note Flottante Google */}
+                        <div className="absolute bottom-10 right-6 lg:right-12 bg-white/90 dark:bg-charcoal/90 backdrop-blur-md p-4 rounded-xl shadow-xl flex items-center gap-3 border border-beige/20 max-w-xs transition">
+                            <div className="bg-emerald-100 dark:bg-emerald-950 p-2.5 rounded-lg text-emerald-800 dark:text-emerald-400">
+                                <i data-lucide="star" className="fill-current w-6 h-6 text-gold"></i>
+                            </div>
+                            <div>
+                                <p className="font-bold text-sm leading-none text-charcoal dark:text-white">4,9 / 5 sur Google</p>
+                                <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">Basé sur 128 avis certifiés</p>
+                            </div>
+                        </div>
+
+                        <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 text-white/50 animate-bounce hidden md:block">
+                            <i data-lucide="chevron-down" className="w-6 h-6"></i>
+                        </div>
+                    </header>
+
+                    {/* SECTION À PROPOS */}
+                    <section id="propos" className="py-24 lg:py-32 max-w-7xl mx-auto px-6 animate-on-scroll">
+                        <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                            <div className="lg:col-span-5 relative">
+                                <span className="text-xs font-semibold uppercase tracking-widest text-olive dark:text-gold block mb-3">L'Origine du Goût</span>
+                                <h2 className="font-title text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight mb-6">
+                                    Le charme d'un bistrot, l'exigence d'un chef.
+                                </h2>
+                                <div className="space-y-4 text-gray-600 dark:text-gray-300 font-light leading-relaxed">
+                                    <p>
+                                        Né d'une envie ardente de faire briller le terroir bordelais, <strong>Legaston</strong> revisite les grands classiques de la cuisine française avec une touche contemporaine audacieuse et inspirée. 
+                                    </p>
+                                    <p>
+                                        Niché au <strong>67 Rue Georges Bonnac</strong>, notre établissement se définit comme un restaurant de quartier élégant mais profondément accessible. Pas de chichis, ici l'accent est mis sur ce qui compte vraiment : la générosité de l'assiette, la fraîcheur absolue des produits récoltés localement et le sourire de notre accueil.
+                                    </p>
+                                </div>
+                                <div className="mt-8 flex items-center gap-6 p-4 rounded-xl bg-beige/20 dark:bg-charcoal border-l-4 border-olive dark:border-gold">
+                                    <div>
+                                        <p className="font-serif italic text-lg text-olive dark:text-beige">"Une cuisine sincère, sincèrement bordelaise."</p>
+                                        <p className="text-xs uppercase tracking-wider font-semibold mt-1 text-gray-500">— L'Équipe Legaston</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="lg:col-span-7 grid grid-cols-2 gap-4">
+                                <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=600&auto=format&fit=crop" alt="Intérieur chaleureux du restaurant Legaston" className="rounded-2xl shadow-md w-full h-80 object-cover mt-8 transform hover:scale-[1.02] transition duration-300" />
+                                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=600&auto=format&fit=crop" alt="Plat gastronomique français soigné" className="rounded-2xl shadow-md w-full h-80 object-cover transform hover:scale-[1.02] transition duration-300" />
+                            </div>
+                        </div>
+                    </section>
+
+                    <hr className="border-beige/30 max-w-7xl mx-auto" />
+
+                    {/* SECTION LES INCONTOURNABLES (CARTE) */}
+                    <section id="carte" className="py-24 bg-beige/10 dark:bg-charcoal/30">
+                        <div className="max-w-7xl mx-auto px-6">
+                            <div className="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+                                <span className="text-xs font-semibold uppercase tracking-widest text-olive dark:text-gold block mb-2">Créations de Saison</span>
+                                <h2 className="font-title text-3xl sm:text-4xl lg:text-5xl font-bold">Les Incontournables de la Carte</h2>
+                                <p className="text-gray-500 dark:text-gray-400 mt-4 font-light">Une carte resserrée et maîtrisée, gage de fraîcheur absolue. Prix moyen par convive : entre 20€ et 30€.</p>
+                            </div>
+
+                            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                {platsIncontournables.map((plat, idx) => (
+                                    <div key={idx} className="bg-white dark:bg-charcoal rounded-2xl overflow-hidden shadow-sm hover:shadow-xl group transition-all duration-300 flex flex-col h-full animate-on-scroll border border-beige/10">
+                                        <div className="overflow-hidden h-64 relative">
+                                            <img src={plat.img} alt={plat.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                                            <div className="absolute top-4 right-4 bg-white/90 dark:bg-darkBg/90 backdrop-blur-md px-3 py-1 rounded-full font-bold text-sm text-olive dark:text-gold">
+                                                {plat.price}
+                                            </div>
+                                        </div>
+                                        <div className="p-6 flex flex-col flex-grow justify-between">
+                                            <div>
+                                                <h3 className="font-title text-xl font-bold group-hover:text-olive dark:group-hover:text-gold transition duration-200">{plat.title}</h3>
+                                                <p className="text-gray-500 dark:text-gray-400 text-sm font-light mt-3 leading-relaxed">{plat.desc}</p>
+                                            </div>
+                                            <div className="mt-6 pt-4 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between text-xs font-semibold tracking-wider uppercase text-gray-400">
+                                                <span>Fait Maison</span>
+                                                <span className="text-olive dark:text-gold flex items-center gap-1">Frais <i data-lucide="check" className="w-3 h-3"></i></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+
+                            <div className="text-center mt-12 animate-on-scroll">
+                                <a href="#reservation" className="inline-flex items-center gap-2 bg-olive text-cream dark:bg-beige dark:text-darkBg px-8 py-3.5 rounded-full font-semibold hover:bg-olive/90 dark:hover:bg-white transition shadow-md">
+                                    Réserver pour déguster <i data-lucide="arrow-right" className="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* SECTION POURQUOI CHOISIR LEGASTON */}
+                    <section id="valeurs" className="py-24 max-w-7xl mx-auto px-6">
+                        <div className="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+                            <span className="text-xs font-semibold uppercase tracking-widest text-olive dark:text-gold block mb-2">Notre Promesse</span>
+                            <h2 className="font-title text-3xl sm:text-4xl lg:text-5xl font-bold">L'expérience d'une table authentique</h2>
+                        </div>
+
+                        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                            {pointsForts.map((item, idx) => (
+                                <div key={idx} className="p-8 rounded-2xl bg-cream dark:bg-charcoal border border-beige/40 dark:border-gray-800 hover:border-olive/30 dark:hover:border-gold/30 shadow-2xs hover:shadow-md transition duration-300 animate-on-scroll">
+                                    <div className="w-12 h-12 rounded-xl bg-olive/10 dark:bg-gold/10 text-olive dark:text-gold flex items-center justify-center mb-6">
+                                        <i data-lucide={item.icon} className="w-6 h-6"></i>
+                                    </div>
+                                    <h3 className="font-title text-lg font-bold mb-3">{item.title}</h3>
+                                    <p className="text-sm text-gray-500 dark:text-gray-400 font-light leading-relaxed">{item.desc}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
+                    {/* SECTION AVIS CLIENTS */}
+                    <section className="py-24 bg-olive text-cream dark:bg-charcoal dark:text-gray-100">
+                        <div className="max-w-7xl mx-auto px-6">
+                            <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                                <div className="lg:col-span-4 animate-on-scroll">
+                                    <span className="text-xs font-semibold uppercase tracking-widest text-gold block mb-2">Paroles de convives</span>
+                                    <h2 className="font-title text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Ce sont nos clients qui en parlent le mieux.</h2>
+                                    <div className="flex items-center gap-1 text-gold mb-2">
+                                        {[...Array(5)].map((_, i) => <i key={i} data-lucide="star" className="fill-current w-5 h-5"></i>)}
+                                    </div>
+                                    <p className="text-2xl font-bold">4,9 <span className="text-base text-gray-300 font-normal">/ 5</span></p>
+                                    <p className="text-sm text-gray-300 font-light mt-1">Évaluation globale basée sur 128 retours d'expérience vérifiés sur Google Business Profile.</p>
+                                </div>
+                                <div className="lg:col-span-8 flex flex-col md:flex-row gap-6">
+                                    {avisGoogle.map((avis, idx) => (
+                                        <div key={idx} className="bg-white/10 dark:bg-darkBg/50 backdrop-blur-sm p-6 rounded-2xl flex flex-col justify-between border border-white/10 flex-1 animate-on-scroll">
+                                            <div>
+                                                <div className="flex items-center justify-between mb-4">
+                                                    <span className="font-semibold text-sm">{avis.name}</span>
+                                                    <span className="text-xs text-gray-300 font-light">{avis.date}</span>
+                                                </div>
+                                                <div className="flex items-center gap-0.5 text-gold mb-3">
+                                                    {[...Array(avis.rating)].map((_, i) => <i key={i} data-lucide="star" className="fill-current w-3.5 h-3.5"></i>)}
+                                                </div>
+                                                <p className="text-sm text-gray-200 dark:text-gray-300 font-light italic leading-relaxed">"{avis.text}"</p>
+                                            </div>
+                                            <div className="mt-4 flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-gold">
+                                                <i data-lucide="shield-check" className="w-3.5 h-3.5"></i> Avis vérifié Google
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    {/* SECTION GALERIE (MASONRY MODERNE) */}
+                    <section id="galerie" className="py-24 max-w-7xl mx-auto px-6">
+                        <div className="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+                            <span className="text-xs font-semibold uppercase tracking-widest text-olive dark:text-gold block mb-2">Immersion Visuelle</span>
+                            <h2 className="font-title text-3xl sm:text-4xl lg:text-5xl font-bold">L'Atmosphère en Images</h2>
+                        </div>
+
+                        {/* Layout de type Masonry en CSS pur pour optimiser la performance */}
+                        <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 animate-on-scroll">
+                            {galeriePhotos.map((photo, idx) => (
+                                <div key={idx} className="masonry-item relative group overflow-hidden rounded-2xl cursor-pointer shadow-xs hover:shadow-lg transition duration-300" onClick={() => setLightboxImg(photo.url)}>
+                                    <img src={photo.url} alt={photo.caption} className="w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                                    <div className="absolute inset-0 bg-linear-to-t from-darkBg/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                                        <p className="text-white font-medium text-sm tracking-wide flex items-center gap-2">
+                                            <i data-lucide="maximize-2" className="w-4 h-4"></i> {photo.caption}
+                                        </p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+
+                        {/* Intégration Section Instagram simulée */}
+                        <div className="mt-16 text-center border-t border-beige/40 pt-12 animate-on-scroll">
+                            <p className="text-sm font-medium tracking-wide flex items-center justify-center gap-2 text-gray-500 dark:text-gray-400">
+                                <i data-lucide="instagram" className="w-4 h-4 text-olive dark:text-gold"></i> Suivez notre quotidien créatif sur <a href="#" className="underline font-bold text-charcoal dark:text-white hover:text-olive">@LegastonBordeaux</a>
+                            </p>
+                        </div>
+                    </section>
+
+                    {/* LIGHTBOX DE LA GALERIE */}
+                    {lightboxImg && (
+                        <div className="fixed inset-0 bg-darkBg/95 backdrop-blur-md z-50 flex items-center justify-center p-4 animate-fadeIn" onClick={() => setLightboxImg(null)}>
+                            <button className="absolute top-6 right-6 text-white hover:text-gold p-2" aria-label="Fermer la vue">
+                                <i data-lucide="x" className="w-8 h-8"></i>
+                            </button>
+                            <img src={lightboxImg} alt="Agrandissement galerie" className="max-w-full max-h-[85vh] rounded-xl object-contain shadow-2xl animate-scaleUp" />
+                        </div>
+                    )}
+
+                    {/* SECTION RESERVATION & CONTACT */}
+                    <section id="reservation" className="py-24 bg-beige/20 dark:bg-charcoal/20">
+                        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-start">
+                            
+                            {/* Formulaire & Boutons de réservation directes */}
+                            <div className="lg:col-span-7 bg-white dark:bg-charcoal p-8 lg:p-12 rounded-3xl shadow-xs border border-beige/10 animate-on-scroll">
+                                <span className="text-xs font-semibold uppercase tracking-widest text-olive dark:text-gold block mb-2">Planifier un moment</span>
+                                <h2 className="font-title text-3xl font-bold mb-6">Réserver votre table chez Legaston</h2>
+                                <p className="text-sm text-gray-500 dark:text-gray-400 font-light mb-8">
+                                    Choisissez le module qui vous convient. Notre système accepte les réservations instantanées. Vous pouvez également nous solliciter par formulaire direct.
+                                </p>
+                                
+                                {/* Choix des plateformes (Zenchef, TheFork, Formulaire personnalisé intégrables facilement ici) */}
+                                <div className="grid sm:grid-cols-2 gap-4 mb-8">
+                                    <button className="flex items-center justify-center gap-3 bg-olive text-cream dark:bg-beige dark:text-darkBg p-4 rounded-xl font-semibold hover:opacity-95 transition">
+                                        <i data-lucide="calendar-check" className="w-5 h-5"></i> Réserver en ligne instantané
+                                    </button>
+                                    <a href="tel:0556513943" className="flex items-center justify-center gap-3 border border-gray-200 dark:border-gray-700 p-4 rounded-xl font-semibold hover:bg-gray-50 dark:hover:bg-darkBg/50 transition">
+                                        <i data-lucide="phone" className="w-5 h-5"></i> Réserver par téléphone
+                                    </a>
+                                </div>
+
+                                <div className="relative flex py-4 items-center">
+                                    <div className="flex-grow border-t border-gray-200 dark:border-gray-800"></div>
+                                    <span className="flex-shrink mx-4 text-gray-400 text-xs uppercase tracking-wider">Ou nous écrire une demande spécifique</span>
+                                    <div className="flex-grow border-t border-gray-200 dark:border-gray-800"></div>
+                                </div>
+
+                                <form className="space-y-4 mt-4" onSubmit={(e) => e.preventDefault()}>
+                                    <div className="grid sm:grid-cols-2 gap-4">
+                                        <div>
+                                            <label className="block text-xs font-semibold uppercase tracking-wider mb-2 text-gray-500">Nom complet</label>
+                                            <input type="text" className="w-full bg-cream dark:bg-darkBg border border-beige/40 dark:border-gray-800 rounded-xl p-3 text-sm focus:outline-none focus:border-olive" placeholder="Votre nom" required />
+                                        </div>
+                                        <div>
+                                            <label className="block text-xs font-semibold uppercase tracking-wider mb-2 text-gray-500">Adresse Email</label>
+                                            <input type="email" className="w-full bg-cream dark:bg-darkBg border border-beige/40 dark:border-gray-800 rounded-xl p-3 text-sm focus:outline-none focus:border-olive" placeholder="nom@exemple.com" required />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label className="block text-xs font-semibold uppercase tracking-wider mb-2 text-gray-500">Votre Message (Privatisation, allergies, événement particulier...)</label>
+                                        <textarea rows="4" className="w-full bg-cream dark:bg-darkBg border border-beige/40 dark:border-gray-800 rounded-xl p-3 text-sm focus:outline-none focus:border-olive" placeholder="Détaillez votre demande ici..."></textarea>
+                                    </div>
+                                    <button type="submit" className="w-full bg-charcoal dark:bg-cream text-white dark:text-darkBg py-3.5 rounded-xl font-semibold hover:opacity-90 transition text-sm">
+                                        Envoyer le message de demande
+                                    </button>
+                                </form>
+                            </div>
+
+                            {/* Informations pratiques */}
+                            <div className="lg:col-span-5 space-y-6 animate-on-scroll">
+                                <div className="bg-white dark:bg-charcoal p-8 rounded-3xl border border-beige/10 space-y-6">
+                                    <h3 className="font-title text-2xl font-bold mb-4">Informations Pratiques</h3>
+                                    
+                                    <div className="flex gap-4">
+                                        <div className="text-olive dark:text-gold mt-1"><i data-lucide="map-pin"></i></div>
+                                        <div>
+                                            <h4 className="font-semibold text-sm uppercase tracking-wide text-gray-400">Adresse de l'établissement</h4>
+                                            <p className="mt-1 text-sm font-medium">67 Rue Georges Bonnac, 33000 Bordeaux</p>
+                                            <div className="mt-3 flex gap-2">
+                                                <a href="https://maps.google.com/?q=67+Rue+Georges+Bonnac+33000+Bordeaux" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-bold text-olive dark:text-gold underline">
+                                                    Obtenir l'itinéraire Maps <i data-lucide="external-link" className="w-3 h-3"></i>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex gap-4">
+                                        <div className="text-olive dark:text-gold mt-1"><i data-lucide="clock"></i></div>
+                                        <div className="w-full">
+                                            <h4 className="font-semibold text-sm uppercase tracking-wide text-gray-400">Heures d'ouverture</h4>
+                                            <div className="mt-2 space-y-1.5 text-sm font-medium">
+                                                <div className="flex justify-between border-b border-gray-100 dark:border-gray-800 pb-1">
+                                                    <span className="text-gray-500">Mardi — Samedi</span>
+                                                    <span>12:00 - 14:30, 19:30 - 22:30</span>
+                                                </div>
+                                                <div className="flex justify-between text-gray-400">
+                                                    <span>Dimanche & Lundi</span>
+                                                    <span className="italic">Fermé</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex gap-4">
+                                        <div className="text-olive dark:text-gold mt-1"><i data-lucide="info"></i></div>
+                                        <div>
+                                            <h4 className="font-semibold text-sm uppercase tracking-wide text-gray-400">Modes de service</h4>
+                                            <p className="mt-1 text-sm font-medium">Repas sur place • Vente à emporter disponible • Pas de livraison à domicile</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                {/* Intégration Google Maps statique/dynamique via Iframe hautement optimisée */}
+                                <div className="rounded-3xl overflow-hidden shadow-xs h-64 border border-beige/20 relative">
+                                    <iframe 
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m4!2s67+Rue+Georges+Bonnac+33000+Bordeaux!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5527e7f620ed77%3A0x9d4a469796bfdf11!2s67%20Rue%20Georges%20Bonnac%2C%2033000%20Bordeaux!5e0!3m2!1sfr!2sfr!4v1710000000000!5m2!1sfr!2sfr" 
+                                        className="w-full h-full border-0 absolute inset-0 grayscale contrast-110 dark:invert" 
+                                        allowFullScreen="" 
+                                        loading="lazy" 
+                                        referrerPolicy="no-referrer-when-downgrade">
+                                    </iframe>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    {/* FOIRE AUX QUESTIONS (FAQ) POUR LE SEO ET RASSURER LES CLIENTS */}
+                    <section className="py-24 max-w-4xl mx-auto px-6 animate-on-scroll">
+                        <div className="text-center mb-12">
+                            <span className="text-xs font-semibold uppercase tracking-widest text-olive dark:text-gold block mb-2">Des questions ?</span>
+                            <h2 className="font-title text-3xl font-bold">Foire Aux Questions</h2>
+                        </div>
+                        <div className="space-y-4">
+                            {faqs.map((faq, idx) => (
+                                <details key={idx} className="group bg-white dark:bg-charcoal rounded-2xl border border-beige/30 dark:border-gray-800 p-6 [&_summary::-webkit-details-marker]:hidden cursor-pointer transition-all duration-300">
+                                    <summary className="flex items-center justify-between gap-1.5 focus:outline-none">
+                                        <h3 className="font-semibold text-base text-charcoal dark:text-white">{faq.q}</h3>
+                                        <span className="shrink-0 rounded-full bg-cream dark:bg-darkBg p-1.5 text-olive dark:text-gold transition duration-300 group-open:-rotate-180">
+                                            <i data-lucide="chevron-down" className="w-4 h-4"></i>
+                                        </span>
+                                    </summary>
+                                    <p className="mt-4 text-sm text-gray-500 dark:text-gray-400 font-light leading-relaxed border-t border-gray-100 dark:border-gray-800 pt-4">
+                                        {faq.a}
+                                    </p>
+                                </details>
+                            ))}
+                        </div>
+                    </section>
+
+                    {/* SECTION NEWSLETTER */}
+                    <section className="py-16 bg-cream dark:bg-charcoal border-y border-beige/40 dark:border-gray-800">
+                        <div className="max-w-3xl mx-auto px-6 text-center animate-on-scroll">
+                            <h3 className="font-title text-2xl font-bold mb-2">Rejoindre le Club Légast</h3>
+                            <p className="text-sm text-gray-500 dark:text-gray-400 font-light mb-6">Soyez informés en priorité de nos changements de cartes saisonnières et de nos événements viticoles exclusifs.</p>
+                            <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" onSubmit={(e)=>e.preventDefault()}>
+                                <input type="email" placeholder="Votre adresse email" className="bg-white dark:bg-darkBg border border-beige/40 dark:border-gray-700 px-4 py-3 rounded-xl text-sm flex-grow focus:outline-none focus:border-olive" required />
+                                <button type="submit" className="bg-olive text-white dark:bg-beige dark:text-darkBg font-semibold px-6 py-3 rounded-xl text-sm transition hover:opacity-90">S'abonner</button>
+                            </form>
+                        </div>
+                    </section>
+
+                    {/* FOOTER */}
+                    <footer className="bg-darkBg text-gray-400 text-sm py-16 border-t border-gray-900">
+                        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+                            <div className="space-y-4">
+                                <span className="font-title text-2xl font-bold text-white tracking-widest">LEGASTON</span>
+                                <p className="font-light text-xs text-gray-500 leading-relaxed">Restaurant de quartier élégant à Bordeaux. Une invitation quotidienne à la redécouverte d'une cuisine bourgeoise et contemporaine faite maison.</p>
+                                <div className="flex space-x-4 text-white">
+                                    <a href="#" aria-label="Facebook" className="hover:text-gold transition"><i data-lucide="facebook" className="w-5 h-5"></i></a>
+                                    <a href="#" aria-label="Instagram" className="hover:text-gold transition"><i data-lucide="instagram" className="w-5 h-5"></i></a>
+                                    <a href="#" aria-label="Tripadvisor" className="hover:text-gold transition"><i data-lucide="compass" className="w-5 h-5"></i></a>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 className="font-semibold text-white uppercase tracking-wider text-xs mb-4">Navigation</h4>
+                                <ul className="space-y-2 text-xs font-light">
+                                    <li><a href="#propos" className="hover:text-white transition">Le Restaurant</a></li>
+                                    <li><a href="#carte" className="hover:text-white transition">La Carte de Saison</a></li>
+                                    <li><a href="#valeurs" className="hover:text-white transition">Nos Engagements</a></li>
+                                    <li><a href="#galerie" className="hover:text-white transition">Galerie Photos</a></li>
+                                    <li><a href="#reservation" className="hover:text-white transition">Réserver une table</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 className="font-semibold text-white uppercase tracking-wider text-xs mb-4">Contact & Accès</h4>
+                                <ul className="space-y-2 text-xs font-light">
+                                    <li>67 Rue Georges Bonnac</li>
+                                    <li>33000 Bordeaux</li>
+                                    <li className="text-white font-medium">Tél : 05 56 51 39 43</li>
+                                    <li>Mail : contact@legaston-bordeaux.fr</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 className="font-semibold text-white uppercase tracking-wider text-xs mb-4">Mentions Légales</h4>
+                                <ul className="space-y-2 text-xs font-light">
+                                    <li><a href="#" className="hover:text-white transition">Mentions Légales</a></li>
+                                    <li><a href="#" className="hover:text-white transition">Politique de Confidentialité</a></li>
+                                    <li><a href="#" className="hover:text-white transition">Gestion des Cookies</a></li>
+                                    <li>© 2026 Legaston. Tous droits réservés.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </footer>
+
+                    {/* BARRE D'ACTION ET APPEL RAPIDE SUR MOBILE */}
+                    <div className="md:hidden fixed bottom-0 left-0 w-full bg-white/95 dark:bg-charcoal/95 backdrop-blur-md border-t border-beige/30 p-3 z-40 flex gap-3 shadow-2xl">
+                        <a href="tel:0556513943" className="flex-1 bg-white border border-gray-300 dark:border-gray-700 dark:bg-darkBg text-charcoal dark:text-white text-center py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="phone" className="w-4 h-4"></i> Appeler
+                        </a>
+                        <a href="#reservation" className="flex-1 bg-olive text-cream dark:bg-beige dark:text-darkBg text-center py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2">
+                            <i data-lucide="calendar" className="w-4 h-4"></i> Réserver
+                        </a>
+                    </div>
+
+                    {/* BOUTON RETOUR EN HAUT */}
+                    {showScrollTop && (
+                        <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="fixed bottom-20 md:bottom-8 right-6 bg-olive text-white dark:bg-beige dark:text-darkBg p-3 rounded-full shadow-xl transition-all duration-300 z-40 hover:scale-110" aria-label="Retour en haut">
+                            <i data-lucide="arrow-up" className="w-5 h-5"></i>
+                        </button>
+                    )}
+
+                </div>
+            );
+        }
+
+        // Rendu final de l'application
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+
+        // Forcer le re-rendu des icônes Lucide après injection du DOM par React
+        setTimeout(() => {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        }, 500);
+    </script>
+</body>
+</html>
